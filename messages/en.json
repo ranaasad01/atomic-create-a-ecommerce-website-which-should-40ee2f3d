@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "searchPlaceholder": "Search ShopNow",
+    "allLabel": "All",
+    "todaysDeals": "Today's Deals",
+    "customerService": "Customer Service",
+    "registry": "Registry",
+    "giftCards": "Gift Cards",
+    "sell": "Sell",
+    "home": "Home",
+    "products": "Products",
+    "cart": "Cart",
+    "signIn": "Sign In"
+  },
+  "footer": {
+    "backToTop": "Back to top",
+    "conditions": "Conditions of Use",
+    "privacy": "Privacy Notice",
+    "help": "Help",
+    "cookies": "Cookie Preferences",
+    "copyright": "© 2024 ShopNow, Inc. or its affiliates. All rights reserved.",
+    "country": "United States",
+    "language": "English",
+    "currency": "USD - U.S. Dollar"
+  },
+  "hero": {
+    "badge": "Limited Time",
+    "title": "Deals on Everything You Love",
+    "subtitle": "Shop millions of products with fast, free delivery on eligible orders.",
+    "cta": "Shop Now",
+    "ctaSecondary": "Today's Deals"
+  },
+  "categories": {
+    "title": "Shop by Category",
+    "subtitle": "Explore our wide selection across every department"
+  },
+  "deals": {
+    "title": "Today's Deals",
+    "subtitle": "Limited-time offers — updated daily",
+    "viewAll": "See all deals"
+  },
+  "featured": {
+    "title": "Featured Products",
+    "subtitle": "Handpicked for you based on top ratings and value",
+    "viewAll": "View all products"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty.",
+    "continueShopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "quantity": "Qty"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping": "Shipping Address",
+    "payment": "Payment Method",
+    "summary": "Order Summary",
+    "placeOrder": "Place Your Order",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "zip": "ZIP Code",
+    "country": "Country",
+    "cardNumber": "Card Number",
+    "expiry": "Expiry Date",
+    "cvv": "CVV"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "freeDelivery": "FREE delivery",
+    "prime": "Prime",
+    "reviews": "customer reviews",
+    "quantity": "Quantity",
+    "brand": "Brand",
+    "category": "Category"
+  },
+  "signIn": {
+    "title": "Sign In",
+    "email": "Email or mobile phone number",
+    "password": "Password",
+    "continue": "Continue",
+    "newCustomer": "New to ShopNow?",
+    "createAccount": "Create your ShopNow account",
+    "forgotPassword": "Forgot your password?"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "backToHome": "Back to Home",
+    "seeMore": "See more",
+    "seeLess": "See less"
+  }
+}
