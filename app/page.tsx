@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { Star, ChevronRight, ChevronDown, Truck, Shield, RotateCcw, Headphones, Zap, ArrowRight, Heart, ShoppingCart, Eye, Clock, Award, TrendingUp } from 'lucide-react';
@@ -31,7 +31,7 @@ const HERO_SLIDES = [
   {
     id: "h2",
     title: "New Arrivals in Fashion",
-    subtitle: "Discover the latest trends from top brands, delivered to your door.",
+    subtitle: "Discover the latest trends from top brands.",
     cta: "Explore Fashion",
     href: "/products?category=fashion",
     bg: "from-[#1a1a2e] to-[#16213e]",
