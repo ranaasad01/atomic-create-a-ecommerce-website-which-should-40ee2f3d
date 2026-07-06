@@ -705,9 +705,7 @@ export default function HomePage() {
                   {/* Stars */}
                   <div className="flex gap-0.5">
                     {Array.from({ length: review.rating }).map((_, i) => (
-                      <Star key={i} size={14} className="fill-[#FF9900] text-[#FF9900]" />
-                    ))}
-                  </div>
+                      <Star key={i} size={14} className="fill-[#FF9900] text-[#FF9900]" />"ShopNow has completely changed how I shop. The delivery is incredibly fast and the prices are unbeatable.</div>
                   {/* Text */}
                   <p className="text-[#0F1111] text-sm leading-relaxed flex-1">
                     "{review.text}"
